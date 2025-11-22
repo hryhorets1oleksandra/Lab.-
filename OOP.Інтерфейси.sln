@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP.Інтерфейси", "OOP.Інтерфейси\OOP.Інтерфейси.csproj", "{FD99E55A-03B8-4094-BE40-97ECB45B077A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD99E55A-03B8-4094-BE40-97ECB45B077A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD99E55A-03B8-4094-BE40-97ECB45B077A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD99E55A-03B8-4094-BE40-97ECB45B077A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD99E55A-03B8-4094-BE40-97ECB45B077A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1DA240F-2441-4437-890A-99A54F56F462}
+	EndGlobalSection
+EndGlobal
